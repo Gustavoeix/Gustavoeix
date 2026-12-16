@@ -15,7 +15,6 @@ Interested in the fundamental principles of nature, intelligence and mathematica
 - Artificial Intelligence
 - Theoretical Physics
 - Number Theory
-- Automated Reasoning
 - AI for Science
 
 ---
