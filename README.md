@@ -6,12 +6,6 @@ Interested in the fundamental principles of nature, intelligence and mathematica
 
 ---
 
-### Research
-
-**[math](https://github.com/Gustavoeix/math)**
-
-Mathematical investigations, research manuscripts, computational experiments and formal verification in Lean, with an emphasis on number theory and AI-assisted mathematical discovery.
-
 ### Research interests
 
 - Artificial Intelligence
